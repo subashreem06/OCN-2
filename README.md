@@ -59,22 +59,21 @@ Key points:
 
 ## TABULATION LED Characteristics (850 nm)
 
-<img width="1599" height="1200" alt="image" src="https://github.com/user-attachments/assets/5aa77761-6f14-444f-85a3-efbddc9bfa2c" />
+<img width="1600" height="1045" alt="WhatsApp Image 2026-12-08 at 10 42 02 PM" src="https://github.com/user-attachments/assets/2ea05c2f-1dfe-420c-8981-8e1ca05473cb" />
 
 
 
 <img width="1200" height="1600" alt="Laser" src="https://github.com/user-attachments/assets/2c3bfdae-b491-4496-8090-f404c79241db" />
 
 ## TABULATION LASER Characteristics (1310 nm)
-<img width="1599" height="1200" alt="image" src="https://github.com/user-attachments/assets/e71b1f96-1ca8-4880-8ab6-47984dc64059" />
+<img width="1600" height="1229" alt="WhatsApp Image 2026-12-08 at 10 42 21 PM" src="https://github.com/user-attachments/assets/9c217089-543d-420c-ba4d-faf9cd57a260" />
 
-ser-attachments/assets/45cbccae-d6c4-4647-ae75-11d7cea7cdd9" />
 
 ---
 
 ## MODEL GRAPH
 
-<img width="1001" height="842" alt="image" src="https://github.com/user-attachments/assets/e4458bae-547c-4beb-8ee5-3d36854eb5ef" />
+<img width="1600" height="1404" alt="WhatsApp Image 2026-12-08 at 10 41 32 PM" src="https://github.com/user-attachments/assets/87d2250e-b30e-4014-aec2-964b2e83e4b2" />
 
 ---
 
@@ -82,6 +81,3 @@ ser-attachments/assets/45cbccae-d6c4-4647-ae75-11d7cea7cdd9" />
 - The VI characteristics of the fiber optic LED and LASER were studied.  
 
 
-
-## TABULATION LASER Characteristics (1310 nm)
-<img width="1599" height="1200" alt="image" src="https://github.com/user-attachments/assets/e71b1f96-1ca8-4880-8ab6-47984dc64059" />
